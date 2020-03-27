@@ -33,7 +33,7 @@
 
 **Tools**
 
-- [Webrtc](https://webrtc.org/) - allows you to make peer to peer connection on the client-side
+- [WebRTC](https://webrtc.org/) - allows you to make peer to peer connection on the client-side
 - [Peer.js](https://peerjs.com/) allows you to use WebRTC, also, [npm package](https://www.npmjs.com/package/peerjs)
 - [Using Firebase with WEBRTC](https://webrtc.org/getting-started/firebase-rtc-codelab)
 
