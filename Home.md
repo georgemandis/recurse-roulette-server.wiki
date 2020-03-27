@@ -1,4 +1,4 @@
 Welcome to the recurse-roulette-server wiki!
 
-- [Roadmap](/roadmap)
-- [RC Session Roulette Feedback](/session-feedback-2020-03-26) (March 26, 2020)
+- [Roadmap](https://github.com/georgemandis/recurse-roulette-server/wiki/Roadmap-%F0%9F%9A%B2)
+- [RC Session Roulette Feedback](https://github.com/georgemandis/recurse-roulette-server/wiki/RC-Session-Roulette-Feedback)
